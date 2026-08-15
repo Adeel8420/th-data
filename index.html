@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="theme-color"
+    content="#1f2937"
+  >
+
+  <meta
+    name="description"
+    content="TH Data - TENET Hostel Data Management"
+  >
+
+  <title>TH Data</title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- Header -->
+    <header class="app-header">
+      <h1>TH Data</h1>
+      <p>TENET Hostel Data Management</p>
+    </header>
+
+
+    <!-- Dashboard -->
+    <main class="dashboard">
+
+      <section class="stats-grid">
+
+        <!-- All Students -->
+        <button
+          class="stat-card"
+          id="allStudentsCard"
+          type="button"
+        >
+          <span class="stat-title">
+            All Students
+          </span>
+
+          <span
+            class="stat-number"
+            id="allStudentsCount"
+          >
+            —
+          </span>
+        </button>
+
+
+        <!-- Active Students -->
+        <button
+          class="stat-card"
+          id="activeStudentsCard"
+          type="button"
+        >
+          <span class="stat-title">
+            Active Students
+          </span>
+
+          <span
+            class="stat-number"
+            id="activeStudentsCount"
+          >
+            —
+          </span>
+        </button>
+
+
+        <!-- Inactive Students -->
+        <button
+          class="stat-card"
+          id="inactiveStudentsCard"
+          type="button"
+        >
+          <span class="stat-title">
+            Inactive Students
+          </span>
+
+          <span
+            class="stat-number"
+            id="inactiveStudentsCount"
+          >
+            —
+          </span>
+        </button>
+
+      </section>
+
+
+      <!-- Students Section -->
+      <section class="section-card">
+
+        <h2>Students</h2>
+
+        <div class="menu-grid">
+
+          <button
+            class="menu-button"
+            id="loadStudentsButton"
+            type="button"
+          >
+            <span>Load Students</span>
+          </button>
+
+
+          <button
+            class="menu-button"
+            id="addStudentButton"
+            type="button"
+          >
+            <span>Add Student</span>
+          </button>
+
+
+          <button
+            class="menu-button"
+            id="editStudentButton"
+            type="button"
+          >
+            <span>Edit Student</span>
+          </button>
+
+
+          <button
+            class="menu-button"
+            id="activeStudentsButton"
+            type="button"
+          >
+            <span>Active Students</span>
+          </button>
+
+        </div>
+
+      </section>
+
+
+      <!-- Loading -->
+      <div
+        id="loadingMessage"
+        class="message loading-message hidden"
+      >
+        Loading...
+      </div>
+
+
+      <!-- Error -->
+      <div
+        id="errorMessage"
+        class="message error-message hidden"
+      ></div>
+
+
+      <!-- App Content -->
+      <section
+        id="appContent"
+        class="content-section"
+      ></section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <span>TH Data</span>
+    </footer>
+
+  </div>
+
+
+  <script src="app.js"></script>
+
+</body>
+</html>
